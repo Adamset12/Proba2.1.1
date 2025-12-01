@@ -1,6 +1,10 @@
 radi = input("Radi de la circumferència? ")
 
-PI = 3.1416
+#<<<<<<< HEAD
+#PI = 3.1416
+#=======
+PI = 3.14159
+#>>>>>>> dev_b
 
 perimetre = 2*PI*float(radi)
 
